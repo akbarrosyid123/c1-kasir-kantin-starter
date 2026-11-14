@@ -1,0 +1,11 @@
+{
+  "name": "c1-kasir-kantin-starter",
+  "version": "1.0.0",
+  "description": "Kerangka awal untuk siswa: isi src/logic.js sampai npm test lulus.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  }
+}
