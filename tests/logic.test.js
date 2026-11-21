@@ -15,7 +15,9 @@ test("subtotal menjumlahkan harga x jumlah", () => {
   // Arrange: nasi goreng 2 porsi (12.000) dan es teh 1 gelas (4.000).
   const items = [{ price: 12000, quantity: 2 }, { price: 4000, quantity: 1 }];
   // Act: hitung subtotal.
+  
   const result = calculateSubtotal(items);
+  
   // Assert: hasilnya harus 28.000.
   assert.equal(result, 28000);
 });
